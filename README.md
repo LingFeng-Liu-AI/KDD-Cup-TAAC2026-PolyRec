@@ -1,6 +1,9 @@
 # KDD-Cup-TAAC2026-PolyRec
 
 最新分数：0.830834
+![Score0.830834](auc/0.830834.png)
+![Score0.830686](auc/0.830686.png)
+
 
 
 > 队伍名称: **PolyRec**  
